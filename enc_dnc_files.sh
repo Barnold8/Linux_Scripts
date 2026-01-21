@@ -1,6 +1,5 @@
 passed=true
 
-echo "$1 $2 $3"
 
 if [ $# -eq 0 ]
   then
@@ -12,7 +11,7 @@ if [ -z "$1" ]
 then
 	echo "No encrypted file specified"
 	passed=false
-	encrypted="$1"
+
 fi
 
 if [ "$1" = "-h" ]; then
@@ -26,7 +25,6 @@ if [ -z "$2" ]
 then
 	echo "No unencrypted file specified"
 	passed=false
-	unencrypted="$2"
 fi
 
 if [ -z "$3" ]; then
