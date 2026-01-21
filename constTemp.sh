@@ -12,10 +12,9 @@ fi
 
 
 while : 
-do 
-	sleep 1
-	clear	
+do 	
 	sleep $sleep_timer
+	clear
 	sensors
 
 done
